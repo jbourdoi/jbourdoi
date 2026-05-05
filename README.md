@@ -1,4 +1,12 @@
-## Hi there 👋
+
+[![](https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/ft_transcendencem.png)](https://github.com/jbourdoi/transcendence_42)
+[![](https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/webservm.png)](https://github.com/jbourdoi/webserv-42)
+[![](https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/cub3dm.png)](https://github.com/jbourdoi/42-cub3d)
+
+
+[portfolio](https://jbourdoi.github.io/)
+
+[linkedin](https://www.linkedin.com/in/jacquesandrebourdoiseau/)
 
 <!--
 **jbourdoi/jbourdoi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
